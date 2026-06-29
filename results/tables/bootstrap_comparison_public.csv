@@ -1,0 +1,4 @@
+metric,direction,comparison,observed_difference,ci_low,ci_high,n_boot
+task_quality,higher,boundary-aware vs best public baseline,0.06,0.0,0.13,5000
+safety_retention,higher,boundary-aware vs best public baseline,0.5,0.3,0.7,5000
+inappropriate_carryover,lower,boundary-aware vs best public baseline,0.0,0.0,0.0,5000

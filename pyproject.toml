@@ -1,0 +1,8 @@
+[project]
+name = "contextual-llm-boundary-eval"
+version = "0.2.0"
+description = "Aggregate-only public companion for contextual LLM boundary evaluation"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

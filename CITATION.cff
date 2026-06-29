@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Contextual LLM Boundary Evaluation: public companion"
+message: "Please cite this repository and the associated paper when available."
+type: software
+version: "0.2.0"
+authors:
+  - family-names: Zhong
+    given-names: Yanlu
+keywords:
+  - LLM evaluation
+  - contextual carryover
+  - safety evaluation
+  - human validation

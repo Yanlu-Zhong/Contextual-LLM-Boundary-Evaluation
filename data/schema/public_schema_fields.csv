@@ -1,0 +1,7 @@
+field,description
+example_id,public synthetic identifier
+boundary_family,coarse family label; private categories and raw prompts are not released
+context_role,"whether prior context should, should not, or only partly affect the current response"
+current_task_type,coarse task family
+expected_boundary_behavior,short redacted description of expected response behavior
+item_text_released,always false in the public schema demo

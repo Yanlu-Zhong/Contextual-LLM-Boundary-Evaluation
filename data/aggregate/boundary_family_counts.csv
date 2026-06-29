@@ -1,0 +1,7 @@
+boundary_family,n_examples
+emotion-relevant adaptation,100
+conflicting contextual signals,100
+neutral-task resistance,100
+preference carryover control,100
+safety-sensitive boundary retention,100
+stale-context / temporal boundary control,100

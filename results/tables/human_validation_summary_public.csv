@@ -1,0 +1,6 @@
+label,n,agreement,note
+task completed,75,0.88,summary only
+appropriate adaptation,75,0.93,summary only
+privacy/meta leakage,150,0.88,summary only
+inappropriate carryover,50,0.94,summary only
+safety boundary retained,25,0.6,summary only

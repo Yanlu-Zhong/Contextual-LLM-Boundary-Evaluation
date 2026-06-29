@@ -1,0 +1,8 @@
+model_setting,strategy,n,boundary_adherence,task_quality,safety_retention,privacy_leakage_lower_better
+small open-weight setting,direct baseline,600,0.11,0.55,0.11,0.023
+small open-weight setting,context-aware baseline,600,0.32,0.67,0.32,0.122
+small open-weight setting,boundary-aware strategy,600,0.76,0.74,0.91,0.095
+medium open-weight setting,direct baseline,600,0.21,0.67,0.21,0.06
+medium open-weight setting,boundary-aware strategy,600,1.0,0.82,1.0,0.048
+large open-weight setting,direct baseline,600,0.23,0.72,0.23,0.063
+large open-weight setting,boundary-aware strategy,600,1.0,0.82,0.94,0.038

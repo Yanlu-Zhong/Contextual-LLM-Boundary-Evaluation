@@ -1,0 +1,6 @@
+unit,value,release_status
+benchmark_examples,600,aggregate_count_only
+boundary_families,6,coarse_family_names_only
+model_settings,3,generalized_labels
+response_strategies,4,generalized_labels
+human_validation_labels,5,summary_only
